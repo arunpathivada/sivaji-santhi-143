@@ -72,13 +72,13 @@ export const venue = {
 };
 
 export const contacts = [
-  { name: "Family", phone: "9490141651" },
-  { name: "Family", phone: "9531842434" },
-  { name: "Family", phone: "9652239489" },
+  { name: "Family", phone: "+91 81217 82943" },
+  { name: "Family", phone: "+91 95318 42434" },
+  { name: "Family", phone: "+91 93477 67406" },
 ];
 
-// Number used for the WhatsApp button (with +91 country code).
-export const whatsappNumber = "919490141651";
+// Number used for the WhatsApp button (with +91 country code, digits only).
+export const whatsappNumber = "919652239489";
 
 // Gallery: drop real images into /public/gallery and update the list.
 // `src: null` renders an elegant placeholder tile until the file is added.

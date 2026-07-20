@@ -26,7 +26,7 @@ export default function FloatingActions() {
               {contacts.map((c) => (
                 <a
                   key={c.phone}
-                  href={`tel:${c.phone}`}
+                  href={`tel:${c.phone.replace(/\s+/g, "")}`}
                   className="flex min-h-[44px] items-center gap-3 rounded-xl bg-white/60 px-3 text-sm font-medium text-maroon transition-colors active:bg-white"
                 >
                   <Phone className="h-4 w-4 text-leaf" />

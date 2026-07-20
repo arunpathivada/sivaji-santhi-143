@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fff8ee;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: theme("colors.ink");
+    background-image:
+      radial-gradient(90% 60% at 50% -10%, rgba(255, 154, 0, 0.12) 0%, rgba(255, 154, 0, 0) 55%),
+      radial-gradient(70% 50% at 100% 100%, rgba(122, 31, 43, 0.08) 0%, rgba(122, 31, 43, 0) 60%),
+      radial-gradient(60% 40% at 0% 80%, rgba(46, 125, 79, 0.06) 0%, rgba(46, 125, 79, 0) 60%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: theme("colors.marigold.DEFAULT");
+    color: #fff;
+  }
+}
+
+@layer components {
+  /* Shimmering gold-foil text for names & headings.
+     line-height + vertical padding keep tall script ascenders (e.g. the "S"
+     flourish in Great Vibes) inside the paint box so their tops aren't clipped. */
+  .text-gold-foil {
+    background-image: theme("backgroundImage.gold-foil");
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: shimmer 6s linear infinite;
+    line-height: 1.3;
+    padding-block: 0.12em;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border: 1px solid rgba(201, 162, 75, 0.35);
+  }
+
+  .glass-maroon {
+    background: linear-gradient(160deg, rgba(122, 31, 43, 0.92), rgba(90, 18, 28, 0.92));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(230, 201, 118, 0.4);
+  }
+
+  /* Thin double gold hairline used as section dividers */
+  .divider-gold {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      theme("colors.gold.DEFAULT") 20%,
+      theme("colors.gold.light") 50%,
+      theme("colors.gold.DEFAULT") 80%,
+      transparent
+    );
+  }
+
+  .eyebrow {
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    /* letter-spacing adds a trailing gap after the last letter, which pushes
+       centered text left. Match it on the left so the text is truly centered. */
+    padding-left: 0.35em;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

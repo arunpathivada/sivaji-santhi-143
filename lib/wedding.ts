@@ -88,10 +88,8 @@ export const whatsappNumber = "919652239489";
 export const gallery: { src: string | null; alt: string; pos?: string }[] = [
   { src: "/gallery/3.jpeg", alt: "With the blessings of Lord Venkateswara", pos: "50% 22%" },
   { src: "/gallery/1.jpeg", alt: "Engagement — hand in hand", pos: "50% 40%" },
-  { src: "/gallery/5.jpeg", alt: "A fun day out together", pos: "15% 40%" },
-  { src: "/gallery/6.jpeg", alt: "Exploring, side by side", pos: "50% 10%" },
-  { src: "/gallery/4.jpeg", alt: "Everyday little moments", pos: "50% 10%" },
-  { src: "/gallery/2.jpeg", alt: "Just the two of us", pos: "50% 10%" },
+  { src: "/gallery/7.jpeg", alt: "A quiet moment together", pos: "50% 30%" },
+  { src: "/gallery/8.jpeg", alt: "Celebrating with our loved ones", pos: "50% 22%" },
 ];
 
 // Optional background music: place a file at /public/audio/theme.mp3
